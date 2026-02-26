@@ -1,0 +1,101 @@
+OrderID,OrderDate,CustomerName,City,Product,Quantity,UnitPrice,TotalSales
+1,2025-06-13,Customer_4,Seattle,Phone,2,373.66,747.32
+2,2025-01-27,Customer_22,Dallas,Laptop,5,661.79,3308.95
+3,2025-01-08,Customer_3,Chicago,Tablet,5,922.93,4614.65
+4,2025-05-24,Customer_7,Dallas,Monitor,2,701.35,1402.7
+5,2025-03-13,Customer_26,Seattle,Tablet,4,543.36,2173.44
+6,2025-02-09,Customer_7,New York,Laptop,1,600.89,600.89
+7,2025-04-02,Customer_28,New York,Headphones,3,1220.34,3661.0199999999995
+8,2025-04-28,Customer_18,Seattle,Monitor,1,850.46,850.46
+9,2025-06-10,Customer_20,New York,Headphones,2,1071.63,2143.26
+10,2025-01-12,Customer_22,Chicago,Phone,1,1290.21,1290.21
+11,2025-01-26,Customer_13,New York,Monitor,3,285.85,857.5500000000001
+12,2025-04-01,Customer_7,New York,Laptop,5,970.72,4853.6
+13,2025-05-17,Customer_24,Chicago,Tablet,4,600.21,2400.84
+14,2025-06-13,Customer_23,Dallas,Tablet,3,1272.14,3816.42
+15,2025-01-15,Customer_8,Seattle,Phone,4,438.22,1752.88
+16,2025-02-24,Customer_30,Dallas,Phone,2,1000.39,2000.78
+17,2025-04-12,Customer_29,San Francisco,Tablet,3,252.46,757.38
+18,2025-05-24,Customer_18,New York,Headphones,4,1351.84,5407.36
+19,2025-04-13,Customer_12,Chicago,Tablet,5,765.6,3828.0
+20,2025-01-13,Customer_28,Seattle,Tablet,2,1198.52,2397.04
+21,2025-04-19,Customer_20,Seattle,Monitor,4,914.04,3656.16
+22,2025-04-30,Customer_17,New York,Headphones,1,1036.41,1036.41
+23,2025-01-30,Customer_22,Dallas,Phone,3,211.75,635.25
+24,2025-04-22,Customer_6,San Francisco,Laptop,3,1459.24,4377.72
+25,2025-02-15,Customer_17,Seattle,Phone,5,933.01,4665.05
+26,2025-02-09,Customer_12,Chicago,Headphones,5,1381.82,6909.099999999999
+27,2025-06-03,Customer_11,San Francisco,Laptop,1,1397.19,1397.19
+28,2025-03-20,Customer_8,Seattle,Tablet,5,1423.08,7115.4
+29,2025-01-22,Customer_24,San Francisco,Laptop,5,1160.46,5802.3
+30,2025-02-02,Customer_22,San Francisco,Headphones,2,434.33,868.66
+31,2025-06-05,Customer_14,Chicago,Headphones,2,1083.78,2167.56
+32,2025-04-13,Customer_22,New York,Monitor,5,704.65,3523.25
+33,2025-03-05,Customer_8,Seattle,Phone,1,903.05,903.05
+34,2025-02-28,Customer_19,Chicago,Laptop,1,1076.37,1076.37
+35,2025-01-16,Customer_8,Seattle,Laptop,3,152.74,458.22
+36,2025-03-02,Customer_9,San Francisco,Tablet,5,241.85,1209.25
+37,2025-05-27,Customer_19,San Francisco,Tablet,4,1220.87,4883.48
+38,2025-02-18,Customer_4,Seattle,Monitor,3,664.19,1992.5700000000002
+39,2025-04-30,Customer_28,Seattle,Laptop,1,633.8,633.8
+40,2025-03-28,Customer_26,Seattle,Tablet,2,325.8,651.6
+41,2025-04-25,Customer_5,San Francisco,Tablet,3,720.81,2162.43
+42,2025-01-20,Customer_15,Dallas,Laptop,1,995.61,995.61
+43,2025-05-19,Customer_27,Seattle,Laptop,2,291.15,582.3
+44,2025-05-05,Customer_16,Chicago,Monitor,1,288.72,288.72
+45,2025-01-01,Customer_13,New York,Monitor,3,663.36,1990.08
+46,2025-05-23,Customer_22,San Francisco,Tablet,2,480.23,960.46
+47,2025-01-15,Customer_19,Dallas,Laptop,3,132.89,398.66999999999996
+48,2025-05-30,Customer_16,Dallas,Headphones,2,132.48,264.96
+49,2025-05-11,Customer_3,Chicago,Laptop,5,148.54,742.6999999999999
+50,2025-03-02,Customer_13,Seattle,Headphones,2,889.43,1778.86
+51,2025-01-11,Customer_20,Seattle,Monitor,5,869.58,4347.900000000001
+52,2025-03-22,Customer_30,New York,Tablet,3,396.09,1188.27
+53,2025-04-12,Customer_5,New York,Monitor,3,1397.08,4191.24
+54,2025-01-19,Customer_1,San Francisco,Headphones,5,1494.34,7471.7
+55,2025-01-19,Customer_18,Chicago,Headphones,3,242.06,726.1800000000001
+56,2025-03-31,Customer_29,Seattle,Tablet,3,463.23,1389.69
+57,2025-04-23,Customer_27,Dallas,Phone,5,1476.59,7382.95
+58,2025-06-17,Customer_17,Seattle,Headphones,3,1401.05,4203.15
+59,2025-01-27,Customer_29,Chicago,Phone,1,1340.08,1340.08
+60,2025-05-22,Customer_5,New York,Phone,5,355.41,1777.0500000000002
+61,2025-03-29,Customer_7,New York,Headphones,4,414.13,1656.52
+62,2025-01-14,Customer_3,San Francisco,Phone,1,55.14,55.14
+63,2025-02-03,Customer_21,New York,Tablet,4,849.94,3399.76
+64,2025-04-20,Customer_18,Seattle,Laptop,1,1420.32,1420.32
+65,2025-06-26,Customer_29,Chicago,Headphones,1,1260.16,1260.16
+66,2025-05-30,Customer_18,Chicago,Monitor,2,110.65,221.3
+67,2025-04-04,Customer_29,Seattle,Phone,2,1039.0,2078.0
+68,2025-06-20,Customer_4,New York,Headphones,4,1462.06,5848.24
+69,2025-02-09,Customer_30,Chicago,Tablet,2,1328.05,2656.1
+70,2025-01-07,Customer_6,New York,Monitor,2,436.87,873.74
+71,2025-06-29,Customer_4,San Francisco,Laptop,4,372.53,1490.12
+72,2025-04-28,Customer_12,New York,Tablet,2,84.31,168.62
+73,2025-02-19,Customer_13,New York,Phone,1,1451.99,1451.99
+74,2025-03-13,Customer_12,Dallas,Monitor,5,530.17,2650.85
+75,2025-01-08,Customer_4,New York,Tablet,5,1445.67,7228.35
+76,2025-03-09,Customer_2,Seattle,Headphones,4,551.25,2205.0
+77,2025-03-22,Customer_14,Dallas,Headphones,1,608.53,608.53
+78,2025-05-28,Customer_7,New York,Laptop,4,52.45,209.8
+79,2025-05-18,Customer_22,Chicago,Phone,4,151.46,605.84
+80,2025-06-20,Customer_30,New York,Headphones,3,1011.91,3035.73
+81,2025-02-01,Customer_24,New York,Headphones,3,1016.99,3050.9700000000003
+82,2025-03-25,Customer_13,New York,Headphones,2,328.17,656.34
+83,2025-06-20,Customer_13,Chicago,Headphones,5,486.38,2431.9
+84,2025-05-21,Customer_27,Seattle,Phone,3,354.76,1064.28
+85,2025-05-29,Customer_20,New York,Monitor,4,691.13,2764.52
+86,2025-02-24,Customer_17,San Francisco,Tablet,1,461.49,461.49
+87,2025-06-19,Customer_21,Dallas,Phone,1,1236.71,1236.71
+88,2025-03-02,Customer_22,New York,Tablet,2,263.66,527.32
+89,2025-01-12,Customer_8,San Francisco,Headphones,1,710.35,710.35
+90,2025-06-11,Customer_19,Chicago,Monitor,4,629.5,2518.0
+91,2025-02-07,Customer_21,Seattle,Laptop,4,367.32,1469.28
+92,2025-06-28,Customer_17,San Francisco,Laptop,5,411.34,2056.7
+93,2025-02-01,Customer_15,Chicago,Monitor,5,1482.44,7412.200000000001
+94,2025-06-02,Customer_11,San Francisco,Headphones,5,668.77,3343.85
+95,2025-05-21,Customer_15,Chicago,Monitor,4,425.83,1703.32
+96,2025-03-05,Customer_27,New York,Headphones,4,958.79,3835.16
+97,2025-03-12,Customer_15,Seattle,Phone,2,443.99,887.98
+98,2025-03-23,Customer_29,Dallas,Laptop,2,268.7,537.4
+99,2025-04-09,Customer_23,Chicago,Tablet,1,651.56,651.56
+100,2025-03-26,Customer_18,San Francisco,Monitor,1,349.91,349.91
